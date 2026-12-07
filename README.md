@@ -47,7 +47,3 @@ python sitecheck.py page.html                            # local file (skips hea
 ```
 
 The exit code is `1` when any high severity issue is found, so it can fail a CI build.
-
-## Limits
-
-It reads the HTML the server sends. Content that only appears after JavaScript runs (single page apps) won't be seen; a headless browser version (Playwright) is the next step. It checks the basics, so it's no substitute for a full WCAG audit or a penetration test.
